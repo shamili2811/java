@@ -1,0 +1,19 @@
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        
+        System.out.println("Enter the temperature in Farenheit");
+        double F=sc.nextDouble();
+        double C=(5/9)*(F-32);
+        System.out.println("TEMP IN CELSIUS:"+C);
+
+        System.out.println("Enter the temperature in Celsius");
+        double Ce=sc.nextDouble();
+        double Fe=((9/5)*Ce)+32;
+        System.out.println("TEMP IN Farenheit:"+Fe);
+        
+       
+    }
+}
