@@ -1,0 +1,18 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       Scanner sc=new Scanner(System.in);
+        String username="admin@gmail.com";
+        String password="admin@123";
+        System.out.println("Enter your username");
+        String USERNAME=sc.next();
+         System.out.println("Enter your password");
+        String PASSWORD=sc.next();
+        if(username.equals(USERNAME) && password.equals(PASSWORD)){
+            System.out.println("VALID");
+        }
+        else{
+            System.out.println("INVALID");
+        }
+    }
+}
